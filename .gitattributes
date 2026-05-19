@@ -1,0 +1,16 @@
+# Normalise line endings: text files use LF in the repo, the working tree
+# uses the OS-native convention.
+* text=auto eol=lf
+
+# Binary blobs — never CRLF-munge these.
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.bmp  binary
+*.pth  binary
+*.pt   binary
+*.xlsx binary
+*.pdf  binary
+
+# If using Git LFS for the model weights, uncomment:
+# checkpoints/*.pth filter=lfs diff=lfs merge=lfs -text

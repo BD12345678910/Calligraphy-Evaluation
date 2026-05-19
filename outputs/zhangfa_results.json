@@ -1,0 +1,90 @@
+{
+  "calligraphy_01.png": {
+    "score": 76.35,
+    "entropy_score": 67.94,
+    "spacing_score": 85.08,
+    "tilt_score": 93.75,
+    "size_score": 49.0,
+    "n_words": 14,
+    "n_rows": 7,
+    "mae_to_grid": 0.893,
+    "mse_to_grid": 2.441
+  },
+  "calligraphy_02.png": {
+    "score": 94.83,
+    "entropy_score": 100.0,
+    "spacing_score": 88.08,
+    "tilt_score": 100.0,
+    "size_score": 84.07,
+    "n_words": 2,
+    "n_rows": 2,
+    "mae_to_grid": 0.0,
+    "mse_to_grid": 0.0
+  },
+  "calligraphy_03.png": {
+    "score": 57.33,
+    "entropy_score": 43.84,
+    "spacing_score": 50.0,
+    "tilt_score": 97.82,
+    "size_score": 52.3,
+    "n_words": 368,
+    "n_rows": 47,
+    "mae_to_grid": 6.205,
+    "mse_to_grid": 314.667
+  },
+  "calligraphy_04.png": {
+    "score": 84.73,
+    "entropy_score": 82.19,
+    "spacing_score": 83.74,
+    "tilt_score": 96.81,
+    "size_score": 73.71,
+    "n_words": 6,
+    "n_rows": 4,
+    "mae_to_grid": 0.167,
+    "mse_to_grid": 0.083
+  },
+  "calligraphy_bad.jpg": {
+    "score": 49.68,
+    "entropy_score": 68.03,
+    "spacing_score": 9.46,
+    "tilt_score": 97.37,
+    "size_score": 1.53,
+    "n_words": 133,
+    "n_rows": 59,
+    "mae_to_grid": 6.455,
+    "mse_to_grid": 286.945
+  },
+  "calligraphy_poor.jpeg": {
+    "score": 84.24,
+    "entropy_score": 82.19,
+    "spacing_score": 88.08,
+    "tilt_score": 100.0,
+    "size_score": 49.42,
+    "n_words": 3,
+    "n_rows": 2,
+    "mae_to_grid": 6.333,
+    "mse_to_grid": 120.333
+  },
+  "test1.png": {
+    "score": 91.68,
+    "entropy_score": 82.19,
+    "spacing_score": 100.0,
+    "tilt_score": 98.2,
+    "size_score": 91.68,
+    "n_words": 2,
+    "n_rows": 1,
+    "mae_to_grid": 0.0,
+    "mse_to_grid": 0.0
+  },
+  "test2.png": {
+    "score": 100.0,
+    "entropy_score": 100.0,
+    "spacing_score": 100.0,
+    "tilt_score": 100.0,
+    "size_score": 100.0,
+    "n_words": 1,
+    "n_rows": 1,
+    "mae_to_grid": 0.0,
+    "mse_to_grid": 0.0
+  }
+}
